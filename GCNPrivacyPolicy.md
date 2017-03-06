@@ -4,4 +4,4 @@ Requested permissions:
 * **External storage** to be able to keep wallet backups and restore from backups. No other file types are accessed.
 * **Full network access** enables the app to connect to the GCN network and fetch auxillary data like exchange rates.
 
-GCN is decentralized. There is no server that would hold any of your private data.
+The application does not collect nor share any personal information. GCN is a decentralized network, therefore transaction data of all users is considered to be public record.
